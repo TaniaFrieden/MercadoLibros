@@ -1,0 +1,90 @@
+/* Layout general */
+.layout {
+  display: flex;
+  height: 100vh; /* La página ocupará todo el alto de la ventana */
+  overflow: hidden;
+}
+
+/* Barra lateral */
+.sidebar {
+  width: 250px; /* Ancho fijo */
+  background-color: #333; /* Fondo oscuro */
+  color: #fff; /* Texto blanco */
+  padding: 20px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.sidebar .menu {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+}
+
+.sidebar .menu li {
+  margin-bottom: 15px;
+  width: 100%;
+}
+
+.sidebar .menu button {
+  background: none;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 10px 20px;
+  text-align: left;
+  width: 100%; /* Ocupa todo el ancho */
+  transition: background-color 0.3s;
+}
+
+.sidebar .menu button:hover {
+  background-color: #555; /* Color de fondo al pasar el cursor */
+}
+
+/* Contenido principal */
+.main-content {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column; /* Apila el Header y el contenido */
+  background-color: #f9f9f9; /* Fondo claro */
+  overflow-y: auto;
+}
+
+/* Header */
+.header {
+  background-color: #222; /* Fondo oscuro */
+  color: white;
+  padding: 15px 20px;
+  font-size: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header .welcome-message {
+  font-size: 18px;
+}
+
+.header .logout-button {
+  background-color: #d9534f;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+.header .logout-button:hover {
+  background-color: #c9302c;
+}
+
+/* Contenido dinámico */
+.content {
+  flex-grow: 1;
+  padding: 20px;
+}
